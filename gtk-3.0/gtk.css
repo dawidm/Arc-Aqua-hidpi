@@ -4129,6 +4129,16 @@ panel-toplevel.background button:not(#tasklist-button), .xfce4-panel.panel butto
     .mate-panel-menu-bar button:active:not(#tasklist-button) label, panel-toplevel.background button:active:not(#tasklist-button) label, .xfce4-panel.panel button:active label, .mate-panel-menu-bar button:active:not(#tasklist-button) image, panel-toplevel.background button:active:not(#tasklist-button) image, .xfce4-panel.panel button:active image, .mate-panel-menu-bar button:checked:not(#tasklist-button) label, panel-toplevel.background button:checked:not(#tasklist-button) label, .xfce4-panel.panel button:checked label, .mate-panel-menu-bar button:checked:not(#tasklist-button) image, panel-toplevel.background button:checked:not(#tasklist-button) image, .xfce4-panel.panel button:checked image {
       color: inherit; }
 
+/* Xfce window buttons (hidpi) */
+.xfce4-panel.panel * {
+  -XfceTasklist-max-button-length: 350; }
+
+/* the panel overrides padding on the button itself, so pad the box inside it */
+.xfce4-panel.panel .tasklist button > box {
+  padding: 0 8px; }
+  .xfce4-panel.panel .tasklist button label {
+    font-size: 1.1em; }
+
 .nautilus-window .floating-bar, .nemo-window .floating-bar {
   padding: 1px;
   background-color: #5294e2;
