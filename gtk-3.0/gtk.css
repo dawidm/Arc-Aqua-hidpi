@@ -4139,6 +4139,10 @@ panel-toplevel.background button:not(#tasklist-button), .xfce4-panel.panel butto
   .xfce4-panel.panel .tasklist button label {
     font-size: 1.1em; }
 
+/* Thunar side pane: more space between rows (hidpi) */
+.thunar .sidebar treeview.view {
+  -GtkTreeView-vertical-separator: 12; }
+
 .nautilus-window .floating-bar, .nemo-window .floating-bar {
   padding: 1px;
   background-color: #5294e2;
